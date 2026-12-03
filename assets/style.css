@@ -1,0 +1,560 @@
+
+/* =========================================================
+   LIFEDESK AI - OLIVE / TAUPE / TERRACOTTA THEME
+   ========================================================= */
+
+:root {
+    --olive: #555640;
+    --olive-hover: #6B6B52;
+    --olive-active: #77765D;
+    --ivory: #F4EFE7;
+    --card: #FBF8F2;
+    --taupe: #E2D8CA;
+    --taupe-border: #E5DCCF;
+    --terracotta: #B4775A;
+    --terracotta-hover: #965E46;
+    --text: #342F28;
+    --muted: #777064;
+    --white: #F5EBDD;
+}
+
+/* MAIN APPLICATION */
+
+.stApp {
+    background: var(--ivory);
+    color: var(--text);
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+header[data-testid="stHeader"] {
+    background: transparent;
+}
+
+.block-container {
+    max-width: 1600px;
+    padding-top: 1.2rem;
+    padding-bottom: 2rem;
+}
+
+/* HIDE DEFAULT DECORATIVE ELEMENTS */
+
+#MainMenu {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+/* =========================================================
+   ICON-ONLY SIDEBAR
+   ========================================================= */
+
+
+/* =========================================================
+   LIFEDESK AI - COMPLETE SIDEBAR DESIGN
+   Olive background | Flat navigation | Visible labels
+   ========================================================= */
+
+section[data-testid="stSidebar"] {
+    background-color: #555640 !important;
+    width: 255px !important;
+    min-width: 255px !important;
+    max-width: 255px !important;
+    border-right: 1px solid #77745E !important;
+}
+
+section[data-testid="stSidebar"] > div {
+    background-color: #555640 !important;
+    width: 255px !important;
+    padding: 20px 17px !important;
+}
+
+/* Sidebar inner content */
+
+section[data-testid="stSidebar"] [data-testid="stSidebarContent"] {
+    background-color: #555640 !important;
+}
+
+/* BRAND */
+
+.sidebar-brand {
+    text-align: center;
+    padding: 12px 4px 22px;
+}
+
+.sidebar-brand-symbol {
+    font-family: Georgia, serif;
+    font-size: 43px;
+    line-height: 1.2;
+    color: #F5EBDD;
+    margin-bottom: 12px;
+}
+
+.sidebar-brand-name {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 28px;
+    color: #F5EBDD;
+    line-height: 1.2;
+}
+
+.sidebar-brand-description {
+    font-size: 12px;
+    line-height: 1.7;
+    color: #E4DDCE;
+    margin-top: 12px;
+}
+
+/* DIVIDER */
+
+.sidebar-divider {
+    height: 1px;
+    width: 100%;
+    background-color: #85826B;
+    margin: 15px 0 20px;
+}
+
+/* NAVIGATION SPACING */
+
+section[data-testid="stSidebar"] .stButton {
+    margin-bottom: 6px !important;
+}
+
+/* NAVIGATION BUTTONS */
+
+section[data-testid="stSidebar"] .stButton > button {
+    width: 100% !important;
+    min-height: 49px !important;
+    height: 49px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    padding: 0 13px !important;
+
+    background: transparent !important;
+    color: #F5EBDD !important;
+
+    border: none !important;
+    border-radius: 3px !important;
+    box-shadow: none !important;
+
+    font-family: "Inter", "Segoe UI", sans-serif !important;
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    text-align: left !important;
+
+    transition: background-color 0.2s ease !important;
+}
+
+/* HOVER */
+
+section[data-testid="stSidebar"] .stButton > button:hover {
+    background-color: #696951 !important;
+    color: #FFFFFF !important;
+    border-radius: 3px !important;
+}
+
+/* ACTIVE PAGE */
+
+section[data-testid="stSidebar"] .stButton > button[kind="primary"] {
+    background-color: #77755D !important;
+    color: #FFFFFF !important;
+
+    border-left: 3px solid #D0A184 !important;
+    border-radius: 3px !important;
+
+    font-weight: 500 !important;
+}
+
+/* REMOVE FOCUS OUTLINE */
+
+section[data-testid="stSidebar"] .stButton > button:focus {
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+/* SIDEBAR STATUS */
+
+.sidebar-system-status {
+    padding: 14px 10px;
+    border: 1px solid #85826B;
+    border-radius: 8px;
+    color: #F5EBDD;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.sidebar-system-status .online {
+    color: #9DC58B;
+    font-size: 15px;
+}
+
+.sidebar-system-status .offline {
+    color: #D9A184;
+    font-size: 15px;
+}
+
+/* HIDE RADIO NAVIGATION IF PRESENT */
+
+section[data-testid="stSidebar"] div[data-testid="stRadio"] {
+    display: none;
+}
+
+/* =========================================================
+   TOP BAR
+   ========================================================= */
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 0 15px;
+}
+
+div[data-testid="stTextInput"] input {
+    background: #EEE7DD !important;
+    border: 1px solid #DED5C9 !important;
+    border-radius: 25px !important;
+    color: var(--text) !important;
+    min-height: 43px !important;
+}
+
+div[data-testid="stTextInput"] input:focus {
+    border-color: var(--olive) !important;
+    box-shadow: 0 0 0 1px var(--olive) !important;
+}
+
+/* =========================================================
+   HERO SECTION
+   ========================================================= */
+
+.hero {
+    background: linear-gradient(
+        110deg,
+        #E9DFD2 0%,
+        #F1E8DD 65%,
+        #D9D0BD 100%
+    );
+    border-left: 4px solid var(--terracotta);
+    border-radius: 2px 15px 15px 2px;
+    padding: 34px;
+    margin: 16px 0 23px;
+}
+
+.hero-label {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    color: #69644E;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(34px, 4vw, 56px);
+    line-height: 1.1;
+    font-weight: 500;
+    color: #28251F;
+    margin: 0;
+}
+
+.hero p {
+    color: #514B42;
+    font-size: 15px;
+    margin-top: 17px;
+    margin-bottom: 0;
+}
+
+/* =========================================================
+   METRIC CARDS
+   ========================================================= */
+
+.metric-card {
+    background: var(--card);
+    border: 1px solid var(--taupe-border);
+    border-radius: 15px;
+    padding: 19px 14px;
+    min-height: 132px;
+    box-shadow: 0 3px 12px rgba(75, 63, 45, 0.04);
+}
+
+.metric-inner {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.metric-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    color: #403B30;
+}
+
+.olive-icon {
+    background: #D8D8BD;
+}
+
+.taupe-icon {
+    background: #E2D1B9;
+}
+
+.terracotta-icon {
+    background: #E6C5AF;
+}
+
+.metric-label {
+    font-size: 12px;
+    color: #5D564C;
+}
+
+.metric-number {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    color: #28251F;
+    font-weight: 600;
+    margin: 4px 0;
+}
+
+.metric-description {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+/* =========================================================
+   WORKSPACE OVERVIEW
+   ========================================================= */
+
+.content-card {
+    background: var(--card);
+    border: 1px solid var(--taupe-border);
+    border-radius: 16px;
+    padding: 24px;
+    min-height: 310px;
+    box-shadow: 0 3px 12px rgba(75, 63, 45, 0.035);
+}
+
+.content-card h2 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    color: #302B25;
+    margin: 0 0 6px;
+}
+
+.content-description {
+    color: #756D62;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.workspace-row {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 13px 0;
+    border-bottom: 1px solid #E9E0D5;
+}
+
+.workspace-icon {
+    width: 35px;
+    min-width: 35px;
+    font-size: 21px;
+    color: #514D3D;
+    text-align: center;
+}
+
+.workspace-title {
+    color: #302D27;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.workspace-subtitle {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.status-pill {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    background: #E4E6D4;
+    color: #51543C;
+    white-space: nowrap;
+}
+
+.status-offline {
+    background: #EEDCD0;
+    color: #925A40;
+}
+
+/* =========================================================
+   FEATURE PANEL
+   ========================================================= */
+
+.feature-panel {
+    min-height: 310px;
+    border-radius: 16px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    background: linear-gradient(
+        135deg,
+        #B6A78D 0%,
+        #817D60 55%,
+        #4C513B 100%
+    );
+    color: #FFF8ED;
+}
+
+.feature-panel h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    line-height: 1.3;
+    font-weight: 500;
+    color: #FFF8ED;
+}
+
+.feature-panel p {
+    color: #EEE5D7;
+    font-size: 13px;
+}
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.stButton > button,
+.stFormSubmitButton > button {
+    background: var(--terracotta);
+    color: #FFFFFF;
+    border: 1px solid var(--terracotta);
+    border-radius: 25px;
+    min-height: 40px;
+    padding: 8px 20px;
+    transition: background 0.2s ease;
+}
+
+.stButton > button:hover,
+.stFormSubmitButton > button:hover {
+    background: var(--terracotta-hover);
+    color: #FFFFFF;
+    border-color: var(--terracotta-hover);
+}
+
+/* =========================================================
+   INPUTS AND CHAT
+   ========================================================= */
+
+.stSelectbox div[data-baseweb="select"] > div,
+.stDateInput input,
+.stTextArea textarea {
+    background: var(--card);
+    border-color: #DED5C9;
+    color: var(--text);
+    border-radius: 10px;
+}
+
+[data-testid="stChatMessage"] {
+    background: var(--card);
+    border: 1px solid var(--taupe-border);
+    border-radius: 13px;
+}
+
+[data-testid="stChatInput"] {
+    background: var(--card);
+    border-radius: 14px;
+}
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.footer {
+    border-top: 1px solid #DED5C9;
+    margin-top: 30px;
+    padding-top: 17px;
+    color: #776F62;
+    font-size: 12px;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+    .hero {
+        padding: 24px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .metric-card {
+        margin-bottom: 10px;
+    }
+}
+
+/* =========================================================
+   SIDEBAR COLLAPSE / EXPAND BUTTON VISIBILITY
+   ========================================================= */
+
+/* Main top header */
+header[data-testid="stHeader"] {
+    background: #F4EFE7 !important;
+    z-index: 1000 !important;
+}
+
+/* Sidebar collapse button */
+header[data-testid="stHeader"] button {
+    background: #555640 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #77765D !important;
+    border-radius: 5px !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* Button icon */
+header[data-testid="stHeader"] button svg {
+    color: #FFFFFF !important;
+    fill: none !important;
+    stroke: #FFFFFF !important;
+}
+
+/* Hover */
+header[data-testid="stHeader"] button:hover {
+    background: #77765D !important;
+    border-color: #B4775A !important;
+}
+
+/* Expanded sidebar */
+section[data-testid="stSidebar"] {
+    background: #555640 !important;
+}
+
+/* Keep expand control visible when sidebar is collapsed */
+[data-testid="stSidebarCollapsedControl"] button,
+button[data-testid="stSidebarExpandButton"] {
+    background: #555640 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #77765D !important;
+    border-radius: 5px !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+

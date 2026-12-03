@@ -1,0 +1,59 @@
+
+# ==========================================
+# LifeDesk AI - Git Ignore
+# ==========================================
+
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite database files
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+database/*.db-journal
+
+# Uploaded documents - keep private
+uploaded_documents/*
+!uploaded_documents/.gitkeep
+
+# ChromaDB vector storage - generated data
+vector_store/*
+!vector_store/.gitkeep
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Logs
+*.log
+logs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code workspace settings
+.vscode/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Test and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
